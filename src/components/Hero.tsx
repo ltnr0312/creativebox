@@ -80,12 +80,13 @@ const Hero = () => {
           </div>
 
           {/* Image */}
-          <div className="relative">
-            <div className="relative z-10">
+          <div className="relative max-w-lg mx-auto lg:mx-0">
+            <div className="relative z-10 overflow-hidden rounded-2xl shadow-card" style={{ aspectRatio: '4/3' }}>
               <img 
                 src={profileImage} 
                 alt="Especialista em Tráfego Pago da Creative Box"
-                className="rounded-2xl shadow-card w-full h-auto"
+                className="w-full h-full object-cover object-top scale-110"
+                style={{ objectPosition: 'center 20%' }}
               />
             </div>
             {/* Decorative border */}
