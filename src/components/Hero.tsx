@@ -87,6 +87,7 @@ const Hero = () => {
                 alt="Especialista em Tráfego Pago da Creative Box"
                 className="w-full h-full object-cover"
                 style={{ objectPosition: 'left top' }}
+                fetchPriority="high"
               />
             </div>
             {/* Decorative border */}
