@@ -86,7 +86,7 @@ const Hero = () => {
                 src={profileImage} 
                 alt="Especialista em Tráfego Pago da Creative Box"
                 className="w-full h-full object-cover"
-                style={{ objectPosition: 'right top' }}
+                style={{ objectPosition: 'left top' }}
               />
             </div>
             {/* Decorative border */}
